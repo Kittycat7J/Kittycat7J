@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "links",
+  "compatibility_date": "2026-12-28",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./public"
+  },
+  "routes": [
+    {
+      "pattern": "kittycat7j.com/*",
+      "zone_name": "kittycat7j.com"
+    }
+  ]
+}
