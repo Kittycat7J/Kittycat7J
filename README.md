@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 title: About Me 
 ---
 radar-beta
-  axis old["1.8-1.7"], smp["Quasar"], discord["Discord"], container["Docker"], l["Linux"], a["Random"]
+  axis old["1.8-1.7"], smp["Tech SMP"], discord["Discord"], container["Docker"], l["Linux"], a["Random"]
   axis left["unfinished"], forks["forks"]
   curve ap['cool huh?']{95, 10, 40, 60, 85, 50, 89, 70}
 
