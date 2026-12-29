@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#230327">
+  <meta name="description" content="Kittycat7J — projects, links, and hosted services.">
+  <title>Kittycat7J</title>
+  <style>
+    :root {
+      font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      font-weight: 400;
+      color-scheme: dark;
+      color: rgba(227, 198, 238, .87);
+      background: #230327;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      --page: #230327;
+      --control: #5a2059;
+      --link: hsl(313, 46%, 62%);
+      --hover: #f253c8;
+      --border: #5a2059;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: var(--page);
+    }
+    a { color: var(--link); font-weight: 500; text-decoration: inherit; }
+    a:hover { border-color: var(--hover); color: #f5c5eb; }
+    .sticky {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      width: 100%;
+      padding: 1em;
+      background: var(--page);
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+    }
+    .sticky a { margin: 0 10px; }
+    main { width: min(80vw, 1000px); padding: 2rem 0 7rem; }
+    h1 { margin: .2em 0; font-size: clamp(2.1rem, 5vw, 3.2rem); line-height: 1.1; }
+    h2 { margin: 1.4em 0 .65em; font-size: 1.7em; line-height: 1.1; }
+    p { line-height: 1.6; }
+    .intro { padding: 1.2em 1.4em; border: 1px solid var(--border); background: var(--control); }
+    .eyebrow { margin: 0; color: #e3c6ee; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+    .subtitle { margin: .35em 0 0; color: #e3c6ee; }
+    .facts { margin: 1em 0 0; padding-left: 1.2em; }
+    .facts li { padding: .12em 0; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1em; }
+    .card { border: 1px solid var(--border); background: var(--page); }
+    .card-header { padding: .75em 1em; background: var(--control); color: #f0d9f4; font-weight: 700; }
+    .card-body { padding: 1em; }
+    .card-body p { margin: 0 0 1em; }
+    .card-link {
+      display: inline-block;
+      padding: .55em .9em;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--control);
+      color: #f0d9f4;
+    }
+    .card-link:hover { border-color: var(--hover); }
+    .search-row { display: flex; gap: .6em; align-items: center; }
+    input {
+      flex: 1;
+      min-width: 0;
+      margin: 0;
+      padding: .6em 1em;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--control);
+      color: #f0d9f4;
+      font: inherit;
+    }
+    button {
+      margin: 0;
+      padding: .6em 1em;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--control);
+      color: #f0d9f4;
+      font: inherit;
+      cursor: pointer;
+    }
+    button:hover, input:hover, input:focus, button:focus-visible { border-color: var(--hover); outline: none; }
+    .service-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .65em; }
+    .service {
+      display: flex;
+      justify-content: space-between;
+      gap: 1em;
+      align-items: center;
+      padding: .8em 1em;
+      border: 1px solid var(--border);
+      background: var(--control);
+      color: #f0d9f4;
+    }
+    .service small { display: block; color: #d8b8df; }
+    .profiles { display: flex; flex-wrap: wrap; gap: .7em; }
+    .profiles a { padding: .65em 1em; border: 1px solid var(--border); background: var(--control); }
+    .empty { display: none; padding: 1em; border: 1px dashed var(--border); }
+    footer {
+      position: fixed;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      padding: 1em;
+      border-top: 1px solid var(--border);
+      background: var(--page);
+      text-align: center;
+    }
+    footer a { margin: 0 .5em; }
+    [hidden] { display: none !important; }
+    @media (max-width: 600px) {
+      main { width: 90vw; padding-top: 1.4rem; }
+      .sticky a { margin: 0 .35em; }
+      .service-list, .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="sticky">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#profiles">Profiles</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <div class="intro">
+        <p class="eyebrow">Hola · Hallo · Hello</p>
+        <h1>Kittycat7J</h1>
+        <p class="subtitle">Personal projects, tools, and hosted services.</p>
+        <ul class="facts">
+          <li>Minecraft 1.7–1.8</li>
+          <li>Discord</li>
+          <li>Docker</li>
+          <li>Linux</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="search-row">
+        <input id="filter" type="search" placeholder="Filter projects and services…" autocomplete="off">
+        <button id="clear" type="button">Clear</button>
+      </div>
+      <div class="cards" style="margin-top:1em">
+        <article class="card searchable" data-search="bedrock cracker estolit minecraft">
+          <div class="card-header">Bedrock Cracker</div>
+          <div class="card-body">
+            <p>Bedrock Cracker for RNG manipulation in Minecraft 1.0—1.8.</p>
+            <a class="card-link" href="https://github.com/Estolit/BedrockCracker" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+            <a class="card-link" href="https://bedrock.kittycat7j.com/" target="_blank" rel="noopener noreferrer">Open site ↗</a>
+          </div>
+        </article>
+        <article class="card searchable" data-search="marimo graphs python notebooks">
+          <div class="card-header">Marimo Graphs</div>
+          <div class="card-body">
+            <p>Interactive Python notebooks and graphing tools.</p>
+            <a class="card-link" href="https://github.com/Kittycat7J/Marimo-Graphs-for-Bedrock-Cracker" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+            <a class="card-link" href="https://marimo.kittycat7j.com/" target="_blank" rel="noopener noreferrer">Open site ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Subdomains & services</h2>
+      <div class="service-list">
+        <a class="service searchable" data-search="matrix home server mirror" href="https://matrix.kittycat7j.com/" target="_blank" rel="noopener noreferrer"><span>matrix.kittycat7j.com<small>Matrix.org server mirror</small><span>↗</span></a>
+        <a class="service searchable" data-search="pronouns pronouns.page" href="https://pronouns.kittycat7j.com/" target="_blank" rel="noopener noreferrer"><span>pronouns.kittycat7j.com<small>My pronouns page</small></span><span>↗</span></a>
+      </div>
+      <p class="empty" id="empty">No matching entries.</p>
+    </section>
+
+    <section id="profiles">
+      <h2>Profiles</h2>
+      <div class="profiles">
+        <a href="https://github.com/Kittycat7J" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://gitlab.com/Kittycat7J" target="_blank" rel="noopener noreferrer">GitLab ↗</a>
+        <a href="https://discord.com/users/943255022458794045" target="_blank" rel="noopener noreferrer">Discord ↗</a>
+        <a href="https://www.youtube.com/@kittycat7j?sub_confirmation=1" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+        <a href="https://www.twitch.tv/kittycat7j" target="_blank" rel="noopener noreferrer">Twitch ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://kittycat7j.com/">kittycat7j.com</a>
+    <span>·</span>
+    <a href="https://github.com/Kittycat7J/Kittycat7J">Profile repository</a>
+  </footer>
+
+  <script>
+    const filter = document.getElementById('filter');
+    const entries = [...document.querySelectorAll('.searchable')];
+    const empty = document.getElementById('empty');
+    function applyFilter() {
+      const query = filter.value.trim().toLowerCase();
+      let shown = 0;
+      for (const entry of entries) {
+        const match = !query || entry.dataset.search.includes(query);
+        entry.hidden = !match;
+        if (match) shown++;
+      }
+      empty.style.display = shown ? 'none' : 'block';
+    }
+    filter.addEventListener('input', applyFilter);
+    document.getElementById('clear').addEventListener('click', () => {
+      filter.value = '';
+      applyFilter();
+      filter.focus();
+    });
+  </script>
+</body>
+</html>
